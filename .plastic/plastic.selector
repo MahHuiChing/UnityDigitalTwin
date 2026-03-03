@@ -1,0 +1,4 @@
+repository "Resort Hotel/Resort Hotel1@18968352060894@cloud"
+  path "/"
+    br "/main"
+    co "/main"

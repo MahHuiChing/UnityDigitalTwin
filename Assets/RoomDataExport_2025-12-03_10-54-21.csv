@@ -1,0 +1,34 @@
+Floor,RoomNumber,RoomType,Status,TotalGuests,RoomPrice,GuestName,GuestContact,CheckIn,CheckOut,EnergyConsumption,WaterConsumption,MainPower,Humidity,Temperature,Amenities
+LEVEL 01,1-01,FamilyRooms,cleaning,4,167,Guest 98,guest33@hotel.com,,,6.209,393.5992,False,39,20,WiFi, TV, Minibar
+LEVEL 01,1-02,Suites,maintenance,1,123,Guest 16,guest93@hotel.com,,,33.36022,133.2928,False,64,24,WiFi, TV, Minibar
+LEVEL 01,1-03,FamilyRooms,occupied,3,474,Guest 82,guest82@hotel.com,,,27.57238,155.4949,True,62,23,WiFi, TV, Minibar
+LEVEL 01,1-04,FamilyRooms,occupied,3,284,Guest 5,guest71@hotel.com,,,25.95855,91.89005,True,37,29,WiFi, TV, Minibar
+LEVEL 01,1-05,Suites,maintenance,1,335,Guest 84,guest11@hotel.com,,,27.12847,263.9034,False,53,25,WiFi, TV, Minibar
+LEVEL 01,1-06,Deluxe,occupied,4,134,Guest 44,guest62@hotel.com,,,34.53856,243.1315,True,30,24,WiFi, TV, Minibar
+LEVEL 01,1-07,Deluxe,maintenance,3,493,Guest 39,guest91@hotel.com,,,14.74796,342.8484,False,44,25,WiFi, TV, Minibar
+LEVEL 01,1-08,FamilyRooms,occupied,4,425,Guest 94,guest72@hotel.com,,,29.17941,202.3321,False,67,21,WiFi, TV, Minibar
+LEVEL 01,1-09,Suites,available,2,181,Guest 73,guest73@hotel.com,,,45.97043,453.4128,True,35,24,WiFi, TV, Minibar
+LEVEL 01,1-10,Suites,cleaning,2,100,Guest 53,guest42@hotel.com,,,16.72657,393.1105,True,44,22,WiFi, TV, Minibar
+LVEL 02,2-01,Deluxe,occupied,4,158,Guest 38,guest52@hotel.com,,,6.003951,312.8862,False,37,22,WiFi, TV, Minibar
+LVEL 02,2-02,Executive,maintenance,1,220,Guest 22,guest83@hotel.com,,,11.66134,84.22563,True,36,26,WiFi, TV, Minibar
+LVEL 02,2-03,FamilyRooms,cleaning,4,444,Guest 61,guest78@hotel.com,,,36.78118,144.7484,True,51,22,WiFi, TV, Minibar
+LVEL 02,2-04,Suites,available,1,207,Guest 8,guest58@hotel.com,,,46.88419,330.0718,False,31,23,WiFi, TV, Minibar
+LVEL 02,2-05,Suites,available,1,355,Guest 22,guest54@hotel.com,,,15.27974,426.7139,True,69,20,WiFi, TV, Minibar
+LVEL 02,2-06,Deluxe,occupied,4,170,Guest 4,guest12@hotel.com,,,40.12462,286.3952,False,31,29,WiFi, TV, Minibar
+LVEL 02,2-07,FamilyRooms,occupied,1,478,Guest 4,guest27@hotel.com,,,13.30078,228.362,True,44,23,WiFi, TV, Minibar
+LVEL 02,2-08,FamilyRooms,maintenance,4,418,Guest 18,guest36@hotel.com,,,42.08074,251.1241,True,67,23,WiFi, TV, Minibar
+LVEL 02,2-09,Suites,occupied,3,331,Guest 66,guest83@hotel.com,,,43.08762,300.0859,False,46,25,WiFi, TV, Minibar
+LVEL 02,2-10,Executive,maintenance,1,331,Guest 12,guest13@hotel.com,,,26.92361,223.6684,True,37,22,WiFi, TV, Minibar
+LVEL 03,3-01,Deluxe,maintenance,4,470,Guest 34,guest93@hotel.com,,,9.443277,281.0167,False,36,26,WiFi, TV, Minibar
+LVEL 03,3-02,FamilyRooms,occupied,1,191,Guest 99,guest66@hotel.com,,,12.1842,464.32,False,63,23,WiFi, TV, Minibar
+LVEL 03,3-03,FamilyRooms,maintenance,3,246,Guest 21,guest11@hotel.com,,,37.07942,499.3588,True,51,24,WiFi, TV, Minibar
+LVEL 03,3-04,Deluxe,cleaning,2,147,Guest 98,guest75@hotel.com,,,49.24229,88.75975,False,37,28,WiFi, TV, Minibar
+LVEL 03,3-05,Suites,maintenance,4,294,Guest 91,guest10@hotel.com,,,30.82603,381.418,True,53,25,WiFi, TV, Minibar
+LVEL 03,3-06,Executive,available,1,193,Guest 66,guest9@hotel.com,,,14.69096,146.6715,False,42,29,WiFi, TV, Minibar
+LVEL 03,3-07,Executive,available,3,309,Guest 13,guest97@hotel.com,,,19.27329,435.3794,False,52,23,WiFi, TV, Minibar
+LVEL 03,3-8,FamilyRooms,available,3,335,Guest 19,guest46@hotel.com,,,7.128853,203.557,True,39,22,WiFi, TV, Minibar
+LVEL 03,3-09,Suites,cleaning,4,239,Guest 71,guest34@hotel.com,,,24.54228,145.6644,False,40,24,WiFi, TV, Minibar
+LVEL 03,3-10,Deluxe,occupied,1,262,Guest 70,guest58@hotel.com,,,16.80056,313.4828,False,34,23,WiFi, TV, Minibar
+
+Summary,,,Status,Total Guests,Total Revenue,,Check-Ins,Check-Outs,Energy Usage,Water Usage,MainPower,Humidity,Temperature,,Time
+,,,,30,8514,,0,0,764.7306,8220.925,,,,2025-12-03_10-54-21
